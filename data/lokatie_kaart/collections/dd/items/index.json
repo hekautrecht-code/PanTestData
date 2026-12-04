@@ -14,7 +14,7 @@
 				"type" : "Point",
 				"coordinates" : [ 136907.79, 456187.48, 2.2 ]
 			},
-			"attributes" : {
+			"properties" : {
 				"panoramagroep_naam" : "Maarsbergerbrug",
 				"panoramagroep_lokatie_id" : 1,
 				"panoramagroep_RD_x" : 136907.79,
@@ -29,7 +29,7 @@
 				"type" : "Point",
 				"coordinates" : [ 136911.29, 456201.9, 2.23 ]
 			},
-			"attributes" : {
+			"properties" : {
 				"panoramagroep_naam" : "Maarsbergerbrug",
 				"panoramagroep_lokatie_id" : 2,
 				"panoramagroep_RD_x" : 136911.29,
@@ -44,7 +44,7 @@
 				"type" : "Point",
 				"coordinates" : [ 136909.68, 456192.58, 5.21 ]
 			},
-			"attributes" : {
+			"properties" : {
 				"panoramagroep_naam" : "Maarsbergerbrug",
 				"panoramagroep_lokatie_id" : 3,
 				"panoramagroep_RD_x" : 136909.68,
