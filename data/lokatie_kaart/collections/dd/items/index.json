@@ -1,12 +1,5 @@
 {
 	"type" : "FeatureCollection",
-	"name" : "Output",
-	"crs" : {
-		"type" : "name",
-		"properties" : {
-			"name" : "EPSG:7415"
-		}
-	},
 	"features" : [
 		{
 			"type" : "Feature",
